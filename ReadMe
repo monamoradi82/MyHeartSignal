@@ -1,0 +1,52 @@
+ Raspberry Pi BLE Health Monitoring System  
+ Bluetooth Low Energy Data Streaming with Flutter App  
+
+This project implements a real-time health monitoring system using Raspberry Pi and a Flutter mobile application. The system enables wireless transmission of sensor data via Bluetooth Low Energy (BLE), allowing real-time visualization and analysis on a mobile device.
+
+
+ 🧩 System Overview
+
+📡 Raspberry Pi
+- Advertises itself as **"RaspBerrypi"** via BLE
+- Hosts a GATT service with a readable characteristic
+- Reads sensor data from a local file (`data.txt`)
+- Streams data to connected clients via BLE
+
+### 📱 Flutter App (Dart)
+- Scans for nearby BLE devices
+- Connects to Raspberry Pi automatically or manually
+- Reads data from BLE characteristic
+- Displays data in a structured table
+- Visualizes data using charts
+- Allows exporting data as CSV file
+
+⚙️ How It Works
+1. Raspberry Pi starts BLE advertising as **"RaspBerrypi"**
+2. Flutter app scans and connects to the device
+3. App discovers BLE services and characteristics
+4. Sensor data is read from Raspberry Pi in real time
+5. Data is parsed and displayed in the UI
+6. User can:
+   - Refresh data manually  
+   - View real-time line charts  
+   - Download data as CSV  
+   - Disconnect from device  
+
+🔄 Core Functionalities
+- BLE device scanning and connection
+- Real-time sensor data streaming
+- Data parsing and structured display
+- Interactive data visualization (charts)
+- CSV export functionality
+
+📊 Data Features
+- Health monitoring using real-time PPG and ECG signals
+- Continuous data logging for offline analysis
+- Live updates with notification support
+- Local storage or Firebase integration for persistence
+🤖 AI Extension (Optional Layer)
+
+The collected data can be stored locally or in Firebase and later processed using AI/ML models to:
+- Predict heart attack risk
+- Detect anomalies in heart signals
+- Enable early warning systems for patients
